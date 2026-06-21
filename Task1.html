@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Image Gallery</title>
+    <link rel="stylesheet" href="task1.css">
+</head>
+<body>
+
+    <header>
+        <h1>Image Gallery</h1>
+        <div class="filter-wrapper">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="nature">Nature</button>
+            <button class="filter-btn" data-filter="architecture">Architecture</button>
+            <button class="filter-btn" data-filter="animals">Animals</button>
+        </div>
+    </header>
+
+    <main class="gallery-container">
+<!---This is the nature Box--->
+            <div class="gallery-item" data-category="nature">
+            <img src="data:image/jpeg;base64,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" alt="Mountain Landscape">
+            <div class="image-overlay"><span>Mountain</span></div>
+        </div>
+        <div class="gallery-item" data-category="nature">
+            <img src="https://picsum.photos/id/10/800/600" alt="Forest Mountains">
+            <div class="image-overlay"><span>Forest Mountains</span></div>
+        </div>
+        <div class="gallery-item" data-category="nature">
+            <img src="https://picsum.photos/id/28/800/600" alt="Peaceful Forest Path">
+            <div class="image-overlay"><span>Peaceful Forest Path</span></div>        
+        </div>
+        <div class="gallery-item" data-category="nature">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzQMFZNcV7ufOptlQsODtKzrc4RBt7qq1Kr_0Cb9dlNg&s=10 " alt="Serene Lake">
+            <div class="image-overlay"><span>Snow Mountains</span></div>
+
+        </div>
+        <div class="gallery-item" data-category="nature">
+            <img src="https://picsum.photos/id/1011/800/600" alt="Suspension Bridge">
+            <div class="image-overlay"><span>Lake</span></div>
+        </div>
+
+<!--- This is the Architecture Box --->
+
+        <div class="gallery-item" data-category="architecture">
+            <img src="https://picsum.photos/id/1031/800/600" alt="Classic Architecture">
+            <div class="image-overlay"><span>Classic Architecture</span></div>
+        </div>
+        <div class="gallery-item" data-category="architecture">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsNX3jk0VwwN46LNqQDb_ErYoTJLhiNhzHsQ6BZAX9Jw&s=10" alt="Modern Skyscraper">
+            <div class="image-overlay"><span>Modern Skyscraper</span></div>
+        </div>
+        <div class="gallery-item" data-category="architecture">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZB31xc644Kiv6HuHWzdqBMNX2SVwMB68Zap0rHfoHaA&s=10" alt="Mahal">
+            <div class="image-overlay"><span>Mahal</span></div>
+        </div>
+        <div class="gallery-item" data-category="architecture">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbox_ZJUa9OH3cxFfycVt9jcL322XCLLS7AWu9zTQiSQ&s=10" alt="Tajmahl">
+            <div class="image-overlay"><span>Tajmahl</span></div>
+        </div>
+        <div class="gallery-item" data-category="architecture">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeHoukYGDT0BcMaivmvMFcQbREhiSmmEWCQmgvkNWcQA&s=10" alt="Villa">
+            <div class="image-overlay"><span>Villa</span></div>
+        </div>
+
+<!--- This is the Animals Box --->
+
+        <div class="gallery-item" data-category="animals">
+            <img src="https://picsum.photos/id/1025/800/600" alt="Cute Pug">
+            <div class="image-overlay"><span>Cute Pug</span></div>
+        </div>
+        <div class="gallery-item" data-category="animals">
+            <img src="https://picsum.photos/id/1074/800/600" alt="Wild Lioness">
+            <div class="image-overlay"><span>Wild Lioness</span></div>
+        </div>
+        <div class="gallery-item" data-category="animals">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1tqaF7_Jh2xOnaz_L_-blh00tEdmkd-5gPBj80T0DMw&s=10" alt="Cat">
+            <div class="image-overlay"><span>Cat</span></div>
+        </div>
+        <div class="gallery-item" data-category="animals">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSX1n3_K0KpKPrs7kBJHfEnIcj6bRHvqJzWfY8BH0Xnvw&s=10" alt="Panda">
+            <div class="image-overlay"><span>Panda</span></div>
+        </div>
+        <div  class="gallery-item" data-category="animals">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzUsuL16x4pmhO1LHytVmZdQQju_adUFzAXOsBcWe_hA&s=10" alt="Dear">
+            <div class="image-overlay"><span>Dear</span></div>
+        </div>
+        <div class="gallery-item" data-category="animals">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTw6F8QJFy-7RCOXGBe5hLY-6pSIon_XK0JZ3Ty3nWzfw&s=10" alt="Panther">
+            <div class="image-overlay"><span>Panther</span></div>
+        </div>    
+    </main>
+
+ <!-- Lightbox Modal -->   
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-content">
+            <button class="close-btn" id="close-btn">&times;</button>
+            <button class="nav-btn prev-btn" id="prev-btn">&#10094;</button>
+            
+            <img src="" alt="" id="lightbox-img">
+            <div class="lightbox-caption" id="lightbox-caption"></div>
+            
+            <button class="nav-btn next-btn" id="next-btn">&#10095;</button>
+        </div>
+    </div>
+
+    <script>
+        const galleryItems = document.querySelectorAll('.gallery-item');
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const lightbox = document.getElementById('lightbox');
+        const lightboxImg = document.getElementById('lightbox-img');
+        const lightboxCaption = document.getElementById('lightbox-caption');
+        const closeBtn = document.getElementById('close-btn');
+        const prevBtn = document.getElementById('prev-btn');
+        const nextBtn = document.getElementById('next-btn');
+
+        let activeItems = [...galleryItems]; 
+        let currentIndex = 0;
+
+        // Category Filtering
+        filterBtns.forEach(button => {
+            button.addEventListener('click', () => {
+                document.querySelector('.filter-btn.active').classList.remove('active');
+                button.classList.add('active');
+
+                const filterValue = button.getAttribute('data-filter');
+
+                galleryItems.forEach(item => {
+                    if (filterValue === 'all' || item.getAttribute('data-category') === filterValue) {
+                        item.classList.remove('hide');
+                    } else {
+                        item.classList.add('hide');
+                    }
+                });
+
+                activeItems = [...galleryItems].filter(item => !item.classList.contains('hide'));
+            });
+        });
+
+        // Lightbox Core Functions
+        function showLightbox(index) {
+            currentIndex = index;
+            const item = activeItems[currentIndex];
+            const imgTarget = item.querySelector('img');
+            
+            lightboxImg.src = imgTarget.src;
+            lightboxCaption.textContent = imgTarget.alt;
+            
+            lightbox.classList.add('active');
+        }
+
+        function closeLightbox() {
+            lightbox.classList.remove('active');
+        }
+
+        function navigateLightbox(direction) {
+            currentIndex += direction;
+            if (currentIndex >= activeItems.length) currentIndex = 0;
+            if (currentIndex < 0) currentIndex = activeItems.length - 1;
+            
+            showLightbox(currentIndex);
+        }
+
+        // Event Listeners
+        galleryItems.forEach(item => {
+            item.addEventListener('click', () => {
+                const targetIndex = activeItems.indexOf(item);
+                if (targetIndex !== -1) {
+                    showLightbox(targetIndex);
+                }
+            });
+        });
+
+        closeBtn.addEventListener('click', closeLightbox);
+        nextBtn.addEventListener('click', () => navigateLightbox(1));
+        prevBtn.addEventListener('click', () => navigateLightbox(-1));
+
+        lightbox.addEventListener('click', (e) => {
+            if (e.target === lightbox) closeLightbox();
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (!lightbox.classList.contains('active')) return;
+            if (e.key === 'Escape') closeLightbox();
+            if (e.key === 'ArrowRight') navigateLightbox(1);
+            if (e.key === 'ArrowLeft') navigateLightbox(-1);
+        });
+    </script>
+</body>
+</html>
